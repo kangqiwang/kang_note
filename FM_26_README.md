@@ -89,3 +89,6 @@
 - Quenten Attigah
 - Alessandro Nunziante
 - Julian Eyestone
+- Guillaume Restes
+- Mike Penders 
+- Tommaso Martinelli
