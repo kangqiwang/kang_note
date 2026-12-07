@@ -7,7 +7,6 @@
 - Castello Lukeba
 - Ousmane Diomande
 - Giorgio Scalvini
-- Fikayo Tomori
 - António Silva
 - James Hill
 
