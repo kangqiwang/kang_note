@@ -17,3 +17,6 @@ Lamine Camara
 # MC
 Éderson
 Alex Scott
+Yasin Ayari
+Scott McTominay
+Jobe Bellingham
