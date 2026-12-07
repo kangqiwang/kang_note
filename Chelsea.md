@@ -1,22 +1,23 @@
 # DC
-Nico Schlotterbeck
-Bremer
-Edmond Tapsoba
-Pierre Kalulu
-Murillo
-Castello Lukeba
-Ousmane Diomande
-Giorgio Scalvini
-Fikayo Tomori
+- Nico Schlotterbeck
+- Bremer
+- Edmond Tapsoba
+- Pierre Kalulu
+- Murillo
+- Castello Lukeba
+- Ousmane Diomande
+- Giorgio Scalvini
+- Fikayo Tomori
+- António Silva
 
 # DM
-Manu Koné
-Martín Zubimendi
-Lamine Camara
+- Manu Koné
+- Martín Zubimendi
+- Lamine Camara
 
 # MC
-Éderson
-Alex Scott
-Yasin Ayari
-Scott McTominay
-Jobe Bellingham
+- Éderson
+- Alex Scott
+- Yasin Ayari
+- Scott McTominay
+- Jobe Bellingham
