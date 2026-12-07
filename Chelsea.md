@@ -9,6 +9,7 @@
 - Giorgio Scalvini
 - Fikayo Tomori
 - António Silva
+- James Hill
 
 # DM
 - Manu Koné
